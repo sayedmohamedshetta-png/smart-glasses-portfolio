@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elsayed Mohamed Shehta | Technical Portfolio</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --soft: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 28px 16px 60px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .avatar {
+      width: 115px;
+      height: 115px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 3px solid var(--accent);
+      background-color: var(--soft);
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 1.95rem;
+      color: var(--text);
+      margin-bottom: 6px;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .subtitle {
+      color: var(--accent);
+      font-size: 1.02rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    section.card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--text);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .feature-box {
+      background-color: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .feature-box strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+    }
+
+    .feature-box span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .cert-card {
+      background-color: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 12px;
+    }
+
+    .cert-meta {
+      color: var(--accent);
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .cert-img {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-top: 12px;
+      background-color: #ffffff;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      background-color: var(--soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+
+    .goal-box {
+      background-color: var(--soft);
+      border-right: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin-top: 14px;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <img src="me.jpeg" alt="Elsayed Mohamed Shehta" class="avatar" />
+        <div>
+          <span class="badge">Faculty of Computers &amp; Information Technology • Year 1</span>
+          <h1>Elsayed Mohamed Shehta</h1>
+          <div class="subtitle">Computer Science &amp; IT Student | C++, Smart Assistive Systems &amp; Hardware</div>
+        </div>
+      </div>
+      <p>
+        أعمل على بناء حلول تقنية عملية تجمع بين البرمجة، المستشعرات، والذكاء الاصطناعي لحل مشكلات واقعية،
+        مع التركيز على إمكانية الوصول والأمان وتجربة الاستخدام.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>المشروع: النظارة الذكية لمساعدة المكفوفين وضعاف البصر</h2>
+      <h3>فكرة المشروع</h3>
+      <p>
+        تصميم نظارة ذكية تستخدم الحساسات والكاميرا والذكاء الاصطناعي لمساعدة المكفوفين وضعاف البصر على التحرك
+        بأمان واستقلالية، والتعرف على الأشياء المحيطة بهم، وقراءة النصوص المطبوعة من خلال تعليمات صوتية.
+      </p>
+
+      <div class="goal-box">
+        <strong>هدف المشروع:</strong> تطوير جهاز ذكي قابل للارتداء يساعد على تحسين إمكانية الوصول والأمان
+        والاستقلالية للأشخاص ذوي الإعاقة البصرية، باستخدام تقنيات الهاردوير والذكاء الاصطناعي.
+      </div>
+
+      <h3 style="margin-top: 22px;">المميزات الرئيسية</h3>
+      <div class="features-grid">
+        <div class="feature-box">
+          <strong>اكتشاف العوائق</strong>
+          <span>اكتشاف العوائق وقياس المسافة بينها وبين المستخدم.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التنبيهات الذكية</strong>
+          <span>إصدار تحذيرات صوتية واهتزازية عند الاقتراب من العوائق.</span>
+        </div>
+        <div class="feature-box">
+          <strong>قراءة النصوص</strong>
+          <span>قراءة الكتب والمستندات واللافتات باستخدام تقنية التعرف على النصوص وتحويلها إلى صوت.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التعرف على الأشياء</strong>
+          <span>تحديد الأشياء المحيطة مثل الأبواب والكراسي والطاولات.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التعرف على العملات</strong>
+          <span>التعرف على العملات الورقية وإخبار المستخدم بقيمتها.</span>
+        </div>
+        <div class="feature-box">
+          <strong>المساعد الصوتي</strong>
+          <span>السماح للمستخدم بالتفاعل مع النظارة من خلال الأوامر الصوتية.</span>
+        </div>
+        <div class="feature-box">
+          <strong>المساعدة في التنقل</strong>
+          <span>توفير إرشادات الاتجاهات وتحديد الموقع.</span>
+        </div>
+        <div class="feature-box">
+          <strong>نظام الطوارئ</strong>
+          <span>إرسال تنبيهات الطوارئ وموقع المستخدم إلى شخص موثوق.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التعرف على الأشخاص</strong>
+          <span>التعرف على الأشخاص المسجلين مسبقًا بموافقتهم.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التصميم الذكي</strong>
+          <span>توفير بطارية قابلة للشحن، وتصميم خفيف الوزن، وأوضاع تشغيل متعددة.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>الشهادة: Computer Hardware Basics</h2>
+      <div class="cert-card">
+        <h3>Computer Hardware Basics — Cisco Networking Academy</h3>
+        <div class="cert-meta">Offered by Innovation University • Completion Date: 05 Dec 2026 • Instructor: Ahmed Salama</div>
+        <p>شهادة إتمام أساسيات مكونات الحاسب الآلي والهاردوير ضمن برنامج Cisco Networking Academy.</p>
+        <img src="cert.jpeg" alt="Computer Hardware Basics Certificate from Cisco Networking Academy" class="cert-img" />
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>المهارات والاهتمامات التقنية</h2>
+      <div class="tags">
+        <span class="tag">C++ Programming</span>
+        <span class="tag">Visual Studio &amp; OnlineGDB</span>
+        <span class="tag">Hardware &amp; Sensors Integration</span>
+        <span class="tag">Computer Vision &amp; Assistive Tech</span>
+        <span class="tag">Technical Workshops &amp; IEEE</span>
+        <span class="tag">Team Collaboration</span>
+      </div>
+    </section>
+
+    <footer>
+      Elsayed Mohamed Shehta • Technical &amp; Academic Portfolio
+    </footer>
+  </div>
+</body>
+</html>
