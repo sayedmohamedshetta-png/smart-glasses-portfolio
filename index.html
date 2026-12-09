@@ -1,311 +1,272 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Elsayed Mohamed Shehta | Technical Portfolio</title>
   <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #ffffff;
-      --soft: #f8fafc;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #0284c7;
-      --accent-soft: #e0f2fe;
-      --border: #e2e8f0;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
     body {
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.75;
-      padding: 28px 16px 60px;
+      background-color: #ffffff;
+      color: #111827;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+      padding: 32px 16px;
     }
-
     .container {
-      max-width: 900px;
+      max-width: 980px;
       margin: 0 auto;
     }
-
-    header.hero {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 32px 28px;
-      margin-bottom: 24px;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
-    }
-
-    .hero-top {
+    .profile-header {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 24px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
       flex-wrap: wrap;
-      margin-bottom: 14px;
     }
-
-    .avatar {
-      width: 115px;
-      height: 115px;
-      border-radius: 50%;
+    .profile-pic {
+      width: 120px;
+      height: 120px;
       object-fit: cover;
-      object-position: top;
-      border: 3px solid var(--accent);
-      background-color: var(--soft);
+      border-radius: 50%;
+      border: 2px solid #d1d5db;
     }
-
-    .badge {
+    .profile-info h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+    .profile-info p {
+      color: #4b5563;
+      font-size: 15px;
+    }
+    .section {
+      margin-bottom: 36px;
+    }
+    .section h2 {
+      font-size: 22px;
+      margin-bottom: 16px;
+      border-bottom: 2px solid #111827;
       display: inline-block;
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 10px;
+      padding-bottom: 4px;
     }
-
-    h1 {
-      font-size: 1.95rem;
-      color: var(--text);
-      margin-bottom: 6px;
-      direction: ltr;
-      text-align: right;
-    }
-
-    .subtitle {
-      color: var(--accent);
-      font-size: 1.02rem;
-      margin-bottom: 8px;
-      font-weight: 600;
-    }
-
-    .hero p {
-      color: var(--muted);
-      max-width: 760px;
-    }
-
-    section.card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      margin-bottom: 22px;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
-    }
-
-    h2 {
-      font-size: 1.35rem;
-      color: var(--text);
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--accent-soft);
-    }
-
-    h3 {
-      font-size: 1.12rem;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    p {
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
-
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin-top: 14px;
-    }
-
-    .feature-box {
-      background-color: var(--soft);
-      border: 1px solid var(--border);
+    .project-card {
+      border: 1px solid #e5e7eb;
       border-radius: 12px;
-      padding: 16px;
-    }
-
-    .feature-box strong {
-      display: block;
-      color: var(--text);
-      margin-bottom: 6px;
-      font-size: 0.98rem;
-    }
-
-    .feature-box span {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .cert-card {
-      background-color: var(--soft);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      margin-top: 12px;
-    }
-
-    .cert-meta {
-      color: var(--accent);
-      font-size: 0.92rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .cert-img {
-      display: block;
-      width: 100%;
-      max-width: 520px;
-      height: auto;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      margin-top: 12px;
+      padding: 24px;
       background-color: #ffffff;
     }
-
+    .project-card h3 {
+      font-size: 21px;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+    .project-subtitle {
+      font-size: 14px;
+      color: #4b5563;
+      margin-bottom: 16px;
+    }
+    .project-overview {
+      font-size: 15px;
+      color: #1f2937;
+      margin-bottom: 20px;
+    }
+    .sub-heading {
+      font-size: 16px;
+      font-weight: bold;
+      color: #111827;
+      margin: 18px 0 10px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .feature-box {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 12px 14px;
+      background-color: #f9fafb;
+    }
+    .feature-box strong {
+      display: block;
+      font-size: 14px;
+      color: #111827;
+      margin-bottom: 4px;
+    }
+    .feature-box span {
+      font-size: 13.5px;
+      color: #374151;
+    }
+    .workflow-list {
+      padding-left: 20px;
+      color: #374151;
+      font-size: 14.5px;
+      margin-bottom: 16px;
+    }
+    .workflow-list li {
+      margin-bottom: 6px;
+    }
     .tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    .tag {
-      background-color: var(--soft);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 6px 14px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-    }
-
-    .goal-box {
-      background-color: var(--soft);
-      border-right: 4px solid var(--accent);
-      padding: 16px 18px;
-      border-radius: 10px;
+      gap: 8px;
       margin-top: 14px;
-      color: var(--text);
     }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-top: 12px;
+    .tag {
+      background-color: #f3f4f6;
+      color: #111827;
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+    }
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .cert-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 16px;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cert-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #f3f4f6;
+    }
+    .cert-card h3 {
+      font-size: 17px;
+      color: #111827;
+    }
+    .cert-card p {
+      font-size: 14px;
+      color: #374151;
+    }
+    .cert-meta {
+      font-size: 13px;
+      color: #6b7280;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <header class="hero">
-      <div class="hero-top">
-        <img src="me.jpeg" alt="Elsayed Mohamed Shehta" class="avatar" />
-        <div>
-          <span class="badge">Faculty of Computers &amp; Information Technology • Year 1</span>
-          <h1>Elsayed Mohamed Shehta</h1>
-          <div class="subtitle">Computer Science &amp; IT Student | C++, Smart Assistive Systems &amp; Hardware</div>
-        </div>
+    <header class="profile-header">
+      <img src="me.jpeg" alt="Elsayed Mohamed Shehta" class="profile-pic" />
+      <div class="profile-info">
+        <h1>Elsayed Mohamed Shehta</h1>
+        <p>First-Year Computer Science Student | Faculty of Computers and Information Technology (FCIT)</p>
       </div>
-      <p>
-        أعمل على بناء حلول تقنية عملية تجمع بين البرمجة، المستشعرات، والذكاء الاصطناعي لحل مشكلات واقعية،
-        مع التركيز على إمكانية الوصول والأمان وتجربة الاستخدام.
-      </p>
     </header>
 
-    <section class="card">
-      <h2>المشروع: النظارة الذكية لمساعدة المكفوفين وضعاف البصر</h2>
-      <h3>فكرة المشروع</h3>
-      <p>
-        تصميم نظارة ذكية تستخدم الحساسات والكاميرا والذكاء الاصطناعي لمساعدة المكفوفين وضعاف البصر على التحرك
-        بأمان واستقلالية، والتعرف على الأشياء المحيطة بهم، وقراءة النصوص المطبوعة من خلال تعليمات صوتية.
-      </p>
+    <section class="section">
+      <h2>Featured Project</h2>
+      <div class="project-card">
+        <h3>AI-Powered Smart Glasses for Blind and Visually Impaired Users</h3>
+        <p class="project-subtitle">Hardware & Software Assistive System | Introduction to Computers Project</p>
 
-      <div class="goal-box">
-        <strong>هدف المشروع:</strong> تطوير جهاز ذكي قابل للارتداء يساعد على تحسين إمكانية الوصول والأمان
-        والاستقلالية للأشخاص ذوي الإعاقة البصرية، باستخدام تقنيات الهاردوير والذكاء الاصطناعي.
-      </div>
+        <p class="project-overview">
+          <strong>Overview & Problem Statement:</strong> Blind and visually impaired individuals face daily challenges
+          in safe mobility, reading printed text, identifying paper currency, recognizing surroundings, and requesting
+          rapid help during emergencies. This project presents wearable, hands-free smart glasses that combine embedded
+          sensors, a miniature camera, computer vision, and offline/real-time voice feedback to enhance independent
+          living.
+        </p>
 
-      <h3 style="margin-top: 22px;">المميزات الرئيسية</h3>
-      <div class="features-grid">
-        <div class="feature-box">
-          <strong>اكتشاف العوائق</strong>
-          <span>اكتشاف العوائق وقياس المسافة بينها وبين المستخدم.</span>
+        <div class="sub-heading">Core System Features</div>
+        <div class="features-grid">
+          <div class="feature-box">
+            <strong>1. Obstacle Detection & Distance Alerts</strong>
+            <span>Uses ultrasonic sensors to detect nearby barriers and warn the user via audio/vibration cues.</span>
+          </div>
+          <div class="feature-box">
+            <strong>2. Paper Currency Recognition</strong>
+            <span>Identifies banknote denominations using camera capture and announces the value aloud.</span>
+          </div>
+          <div class="feature-box">
+            <strong>3. Text Reading (OCR)</strong>
+            <span>Scans signs, labels, and documents and converts printed text into clear spoken audio.</span>
+          </div>
+          <div class="feature-box">
+            <strong>4. Object Recognition</strong>
+            <span>Detects everyday objects in front of the user and describes them in real time.</span>
+          </div>
+          <div class="feature-box">
+            <strong>5. Hands-Free Voice Commands</strong>
+            <span>Allows the user to switch modes and trigger actions naturally using spoken commands.</span>
+          </div>
+          <div class="feature-box">
+            <strong>6. Smart Audio Navigation</strong>
+            <span>Provides turn-by-turn voice guidance and GPS location tracking for safer outdoor movement.</span>
+          </div>
+          <div class="feature-box">
+            <strong>7. Emergency SOS Alerts</strong>
+            <span>Sends instant emergency alerts with live GPS coordinates to pre-registered family contacts.</span>
+          </div>
+          <div class="feature-box">
+            <strong>8. Known Person Recognition</strong>
+            <span>Recognizes saved faces of family members or friends and announces their names privately.</span>
+          </div>
         </div>
-        <div class="feature-box">
-          <strong>التنبيهات الذكية</strong>
-          <span>إصدار تحذيرات صوتية واهتزازية عند الاقتراب من العوائق.</span>
-        </div>
-        <div class="feature-box">
-          <strong>قراءة النصوص</strong>
-          <span>قراءة الكتب والمستندات واللافتات باستخدام تقنية التعرف على النصوص وتحويلها إلى صوت.</span>
-        </div>
-        <div class="feature-box">
-          <strong>التعرف على الأشياء</strong>
-          <span>تحديد الأشياء المحيطة مثل الأبواب والكراسي والطاولات.</span>
-        </div>
-        <div class="feature-box">
-          <strong>التعرف على العملات</strong>
-          <span>التعرف على العملات الورقية وإخبار المستخدم بقيمتها.</span>
-        </div>
-        <div class="feature-box">
-          <strong>المساعد الصوتي</strong>
-          <span>السماح للمستخدم بالتفاعل مع النظارة من خلال الأوامر الصوتية.</span>
-        </div>
-        <div class="feature-box">
-          <strong>المساعدة في التنقل</strong>
-          <span>توفير إرشادات الاتجاهات وتحديد الموقع.</span>
-        </div>
-        <div class="feature-box">
-          <strong>نظام الطوارئ</strong>
-          <span>إرسال تنبيهات الطوارئ وموقع المستخدم إلى شخص موثوق.</span>
-        </div>
-        <div class="feature-box">
-          <strong>التعرف على الأشخاص</strong>
-          <span>التعرف على الأشخاص المسجلين مسبقًا بموافقتهم.</span>
-        </div>
-        <div class="feature-box">
-          <strong>التصميم الذكي</strong>
-          <span>توفير بطارية قابلة للشحن، وتصميم خفيف الوزن، وأوضاع تشغيل متعددة.</span>
-        </div>
-      </div>
-    </section>
 
-    <section class="card">
-      <h2>الشهادة: Computer Hardware Basics</h2>
-      <div class="cert-card">
-        <h3>Computer Hardware Basics — Cisco Networking Academy</h3>
-        <div class="cert-meta">Offered by Innovation University • Completion Date: 05 Dec 2026 • Instructor: Ahmed Salama</div>
-        <p>شهادة إتمام أساسيات مكونات الحاسب الآلي والهاردوير ضمن برنامج Cisco Networking Academy.</p>
-        <img src="cert.jpeg" alt="Computer Hardware Basics Certificate from Cisco Networking Academy" class="cert-img" />
-      </div>
-    </section>
+        <div class="sub-heading">System Architecture (Inputs, Processing & Outputs)</div>
+        <ul class="workflow-list">
+          <li><strong>Inputs:</strong> Live video frames from an embedded camera, distance readings from ultrasonic sensors, GPS coordinates, and user speech via a built-in microphone.</li>
+          <li><strong>Processing:</strong> Microcontroller and embedded vision/AI modules perform obstacle distance calculation, Optical Character Recognition (OCR), object/currency/face classification, and speech command parsing.</li>
+          <li><strong>Outputs:</strong> Real-time spoken audio feedback through an earpiece/bone-conduction speaker, haptic vibration warnings, and automated SOS SMS/location notifications.</li>
+        </ul>
 
-    <section class="card">
-      <h2>المهارات والاهتمامات التقنية</h2>
-      <div class="tags">
-        <span class="tag">C++ Programming</span>
-        <span class="tag">Visual Studio &amp; OnlineGDB</span>
-        <span class="tag">Hardware &amp; Sensors Integration</span>
-        <span class="tag">Computer Vision &amp; Assistive Tech</span>
-        <span class="tag">Technical Workshops &amp; IEEE</span>
-        <span class="tag">Team Collaboration</span>
+        <div class="sub-heading">Hardware & Software Stack</div>
+        <div class="tags">
+          <span class="tag">Microcontroller / Embedded Board</span>
+          <span class="tag">Camera Module</span>
+          <span class="tag">Ultrasonic Sensor</span>
+          <span class="tag">GPS & GSM Module</span>
+          <span class="tag">Microphone & Audio Output</span>
+          <span class="tag">Computer Vision & OCR</span>
+          <span class="tag">Text-to-Speech (TTS)</span>
+          <span class="tag">C++ / Python</span>
+        </div>
       </div>
     </section>
 
-    <footer>
-      Elsayed Mohamed Shehta • Technical &amp; Academic Portfolio
-    </footer>
+    <section class="section">
+      <h2>Certifications</h2>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <img src="cert.jpeg" alt="Cisco Computer Hardware Basics Certificate" />
+          <h3>Cisco Computer Hardware Basics</h3>
+          <p>Verified certification covering core computer hardware components, assembly, and troubleshooting.</p>
+        </div>
+
+        <div class="cert-card">
+          <img src="Cybersecurity-cert.jpg" alt="Certificate of Attendance - Cybersecurity Workshop" />
+          <h3>Certificate of Attendance — Cybersecurity Workshop</h3>
+          <p>
+            Presented to <strong>Elsayed Mohamed Shehta</strong> for active participation and valuable presence in the
+            Cybersecurity Workshop, with eagerness to learn and engage in the workshop's topics.
+          </p>
+          <p class="cert-meta">
+            Organized by: IEEE Innovation University SB, SIT, Cyberrinno Club & Faculty of Computers and
+            Information Technology (FCIT)
+          </p>
+          <p class="cert-meta">Signed by: Prof. Dr. Lamiaa Elrefaei, Dean, Faculty of Computers and Information Technology (FCIT)</p>
+        </div>
+      </div>
+    </section>
   </div>
 </body>
 </html>
